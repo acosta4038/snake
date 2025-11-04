@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>🐍 Snake Game</h1>
+    <div class="hud">
+      <label>Jugador: <input id="username" placeholder="Tu nombre"></label>
+      <label>Nivel: 
+        <select id="level">
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+        </select>
+      </label>
+      <button id="start">Iniciar</button>
+      <a href="/ranking" class="ranking-link">🏆 Ranking</a>
+    </div>
+    <canvas id="board" width="720" height="480"></canvas>
+    <p>Puntuación: <strong id="score">0</strong></p>
+    <p id="status" class="status">Esperando inicio...</p>
+  </main>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+BOARD_WIDTH = 30
+BOARD_HEIGHT = 20
+BASE_TICK_RATE = 2
+RANKING_FILE = "app/data/ranking.json"

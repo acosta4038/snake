@@ -1,0 +1,14 @@
+services:
+  snake-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: snake-game
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./app:/app/app
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: >
+      sh -c "uvicorn app.server:app --host 0.0.0.0 --port 8000 --reload"

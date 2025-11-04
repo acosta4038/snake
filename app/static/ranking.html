@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ranking de Jugadores</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>🏆 Ranking de Jugadores</h1>
+    <table id="rankingTable">
+      <thead><tr><th>Jugador</th><th>Nivel</th><th>Puntuación</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <a href="/">⬅ Volver al juego</a>
+  </main>
+  <script>
+    fetch('/api/ranking').then(r=>r.json()).then(data=>{
+      const tbody=document.querySelector('#rankingTable tbody');
+      data.forEach(r=>{
+        const tr=document.createElement('tr');
+        tr.innerHTML=`<td>${r.username}</td><td>${r.level}</td><td>${r.score}</td>`;
+        tbody.appendChild(tr);
+      });
+    });
+  </script>
+</body>
+</html>

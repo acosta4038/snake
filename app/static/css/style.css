@@ -1,0 +1,36 @@
+:root {
+  --bg: #0f172a;
+  --board-bg: #1e293b;
+  --snake-color: #22d3ee;
+  --food-color: #f43f5e;
+  --text: #e2e8f0;
+  --accent: #38bdf8;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', Roboto, Ubuntu, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+}
+.container {
+  max-width: 860px;
+  padding: 1rem;
+  text-align: center;
+}
+h1 {
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+canvas {
+  background: var(--board-bg);
+  border: 2px solid #334155;
+  border-radius: 12px;
+}
+table { width:100%; border-collapse: collapse; margin-top:1rem; }
+th,td { border:1px solid #334155; padding:8px; }
+th { background: var(--accent); color: var(--bg); }
+a { color: var(--accent); text-decoration:none; }
